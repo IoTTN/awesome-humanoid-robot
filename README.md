@@ -63,6 +63,7 @@
 | Learn robotics basics | [MIT 6.832 Underactuated Robotics](https://underactuated.csail.mit.edu/) |
 | Run a humanoid in simulation | [Isaac Lab + Humanoid-Gym](https://github.com/roboterax/humanoid-gym) |
 | Train a walking policy | [legged_gym (ETH)](https://github.com/leggedrobotics/legged_gym) |
+| Plan a locomotion evaluation | [BotsTest humanoid control roadmap](https://botstest.com/roadmaps/research/locomotion-humanoid-research/) |
 | Manipulate objects | [Mobile ALOHA](https://github.com/MarkFzp/mobile-aloha) |
 | Read the key paper | [Learning to Walk in Minutes](https://arxiv.org/abs/2109.11978) |
 | Buy a research robot | [Unitree G1](https://www.unitree.com/g1/) (~$16k) |
