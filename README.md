@@ -431,6 +431,8 @@ Converting human motion to robot motion.
 - [MIT 6.832 Underactuated Robotics](https://underactuated.csail.mit.edu/) — Tedrake's canonical course on legged and underactuated systems. [YouTube](https://www.youtube.com/playlist?list=PLkx8KyIQkMfX1WpzjxzhRkEN5o4M4p4pU)
 - [Humanoid Robotics](https://ocw.mit.edu/courses/6-832-underactuated-robotics-spring-2022/) — MIT OpenCourseWare.
 - [Robot Academy](https://robotacademy.net.au/) — Peter Corke's free robotics video course.
+- [Humanoid Comic](https://humanoidcomic.com/) — Free comic series teaching humanoid locomotion, dexterous hands and foundation models.
+- [Humanoids.Training](https://humanoids.training/) — Humanoid crew training guides, robot manuals and courses for operators and technicians.
 
 ### Books
 
